@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 1DSlhb7ZHn4UOb9RR5cXsw
-! Version: 202612190951
+! Checksum: dzrSQwTDxTr8ZizsYhP31w
+! Version: 202612200952
 ! Title: EasyList China
-! Last modified: 19 Dec 2026 09:51 UTC
+! Last modified: 20 Dec 2026 09:52 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/easylistchina/
 !
@@ -1307,7 +1307,7 @@ newduba.cn###jq_youxi
 ###centerAd
 ##.banner-slot-wrap[style^="margin-top:8px;margin-bottom:"]
 ##.nav-link[name="temp_ad_adcontrol"]
-##.t.z > #sad[style="display: block;"]
+###main #sad
 !----------------------------------Ads-Union----------------------------------!
 ##a[href*="/122.51.121.126:"]
 ##a[href*="/137.220.194.105:"]
@@ -1321,6 +1321,14 @@ newduba.cn###jq_youxi
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
 !
+||8ftw3tdxgs.com^
+||nauseated06.com^
+||hr9ybtxgwv.com^
+||isrh8hj675.com^
+||5ez1vpzobv.com^
+||tobjobbnmi.icu^
+||rt6zaunou7.com^
+||dsaki8cere.com^
 ||mjcnps2nd.com^
 ||xe9plzebu.com^
 ||9ckex7lxg.com^
@@ -16281,8 +16289,9 @@ guailie.com#@#.google-ad
 !#2
 !#3
 !#4hu.tv
+||4hu.tv/json/i/*.json
 ||instruno.com/public3/json/i/*.json
-###__nuxt img[decoding="async"][loading="eager"][src^="data"]
+###__nuxt img[decoding="async"][loading="eager"][src*="gif"]
 ||blossomfx.cn^
 ||qhdjhsc.com^
 ||tskmnawb.com^
