@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: YMspDDyJi/IQIdanaGx64g
-! Version: 202612231102
+! Checksum: cAhwWTCZ+iLMh8SZ1E5Lmw
+! Version: 202612241112
 ! Title: EasyList China
-! Last modified: 23 Dec 2026 11:02 UTC
+! Last modified: 24 Dec 2026 11:12 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/easylistchina/
 !
@@ -1321,10 +1321,21 @@ newduba.cn###jq_youxi
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
 !
+||63wtvn4rt3.com^
+||gfjfgl3cc6.com^
+||t763tnrfrj.com^
+||likfyuha1h.com^
+||interesting29.com^
+||c13yw0ft3l.com^
+||vohhkihneg.icu^
+||nowcuebnkd.icu^
 ||pdzbn1oe3.com^
 ||w9ogmsbey.com^
 ||literate35.com^
 ||j5pqggnjc.com^
+||199taiirg.com^
+||vyjpuhny.com^
+||csagy26co.com^
 ||minimum75.com^
 ||muagcoqppa.com^
 ||if5m4go0d1.com^
@@ -17453,6 +17464,7 @@ fqsousou.com,kengso.com#@#.user-share
 @@/share/js/*$domain=yunpanjingling.com
 @@/social-share.$domain=patentguru.com
 @@/wp-content/*/social_$domain=servercat.me
+@@||wegame.com.cn/helper/$generichide
 @@||126.net/163/frontend/share/js/
 @@||189.cn^*/shareBox.
 @@||aliyundrive.com^*/share_link/$xmlhttprequest
