@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! Title: LowTechFilter TW165 redirect
-! Version: 2026.1224.1
+! Version: 2026.1225.2
 ! Expires: 1 hour
 ! Homepage: https://t.me/AdBlock_TW
 ! ----------------------------------------------------------------------
@@ -35,6 +35,7 @@
 ||117.sasa.best^$dnsrewrite=NOERROR;A;34.102.218.71
 ||11bk.criptonitecorei.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||11stglobal.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||12.shopee18.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||12.shopsyx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||122.66821.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||128.sasa.best^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -83,6 +84,7 @@
 ||2025edge.edgexxd.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||2025edge.edgexxe.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||202601112143.airbnb-vip.vip^$dnsrewrite=NOERROR;A;34.102.218.71
+||2026112.vectorvisionary.cn^$dnsrewrite=NOERROR;A;34.102.218.71
 ||208.winn6668.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||23.yesoss.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||24.auct.it.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -501,6 +503,7 @@
 ||abce-commerce.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||abd.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||abit.goldbitgreat.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||ablebxlab.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||abroad-h5.dongjiahao.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||abroad-nnh5.fengyatech.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||abunshop.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -531,6 +534,7 @@
 ||acgbtdex.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||achieve.rtcmt.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||acirobot.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||aclecxlab.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||acn.yaewsn.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||acq168.ubggi.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||acquisition.mkrcoinlodsn.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -549,6 +553,7 @@
 ||ad.isthewhy2.cyou^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ada.alcoaiesr.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||adavdaatewa.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||adavdaatewc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||adavdatw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||adavdeab-tw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||adavdeaba-tw.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -561,6 +566,7 @@
 ||addmklwhisky.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||adfxhub.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||adgeekao.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||adgeekbu.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||adgeekhj.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||adgeekjz.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||adgeekzt.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -588,6 +594,7 @@
 ||ae888.rlaza.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ae888.rlazan.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aed.genesryktae.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||aegethjh.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aem.esnmall.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aen-pro.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aenrwa-asia.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -789,6 +796,8 @@
 ||alsdaklmlxzc.yuanpupak.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||alsetmarkets.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||altitudebtk.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||altitudefeh.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||altitudejjf.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||altrmedicp.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||alx.iaglim.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||alxexlabx.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -822,6 +831,7 @@
 ||amg666.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||amgenfinance-group.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||amitytpen.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||amlemxlab.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||amlyyl158.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ammmine.org^$dnsrewrite=NOERROR;A;34.102.218.71
 ||amsonu.icu^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -887,6 +897,7 @@
 ||anybuyshops.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||anying-zhitong.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||anzcoins-svipsaz.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||aoleoxlab.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aolve.online^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aope.besp.website^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aope.bsep.online^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -910,6 +921,7 @@
 ||apexchain.art^$dnsrewrite=NOERROR;A;34.102.218.71
 ||apexcoin.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||apexglobal-arcade.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||apexglobal-assortment.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||apexglobal-boutique.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||apexglobal-collection.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||apexglobal-destination.shop^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -1411,6 +1423,7 @@
 ||app.putese.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||app.putjsv.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||app.pvhjdty.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||app.pxcef.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||app.pytudr.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||app.qianff14.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||app.qmntkq.top^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -1498,6 +1511,7 @@
 ||app.uisopad.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||app.usndjdf.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||app.uthfirygv.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||app.uvowsx.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||app.uwuyfe.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||app.uyvifdjgh.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||app.vbckjoy.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -1612,6 +1626,7 @@
 ||apuur.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||apyjly.jfbdesa.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||apzrd.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
+||apzye.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aqq778.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aqraqr.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||arbitrons.ai^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -1633,6 +1648,7 @@
 ||arexr99.jobsvroes.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||arkatia.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||arkenltd.cc^$dnsrewrite=NOERROR;A;34.102.218.71
+||arlerxlab.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||art-charger.info^$dnsrewrite=NOERROR;A;34.102.218.71
 ||art-charger.pro^$dnsrewrite=NOERROR;A;34.102.218.71
 ||art-deepgtp.top^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -1719,6 +1735,7 @@
 ||asreward.io^$dnsrewrite=NOERROR;A;34.102.218.71
 ||assassin.fasc.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||assetasis.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||assetsmma.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||assetsuk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||assos.trans-buys.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||astarwap.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -1752,11 +1769,13 @@
 ||aucnsg.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aucnsk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||auctionhouse.eu.cc^$dnsrewrite=NOERROR;A;34.102.218.71
+||aucucn3.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||audacitycapitaip.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||audacitycapitalx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||audacitycapitaux.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||audacitycapitram.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||audi666.qtint.net^$dnsrewrite=NOERROR;A;34.102.218.71
+||augurkua.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||auniswap.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aurevantheonix.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||aurex.cyou^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -1783,11 +1802,13 @@
 ||austyn.imtrom.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||austyn.imtrone.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||autopreu.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||auwiyer.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||auwxijzsyokef-ann.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||auwxijzsyokef-lwr.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||auwxijzsyokef-pjy.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||auwxijzsyokef-sdf.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||auwxijzsyokef-vcs.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||auwxijzsyokef-vxs.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||avaantiii.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||avainvestuk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||avantidefii.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -1998,6 +2019,7 @@
 ||benyaaie.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||benyacpany.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||benyasec1.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||benyasssxva.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bep20-defi.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bepumarkets.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ber.rimfxgroup.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -2047,6 +2069,7 @@
 ||bgetoken.pro^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bgk.khdsaghdop.org^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bglqi.sbs^$dnsrewrite=NOERROR;A;34.102.218.71
+||bgxgold.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bhhsdjfj.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bhtopapp.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bhwjs138.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -2082,6 +2105,7 @@
 ||bikotousdt.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bin.tfakw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bin.tfazb.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||bin.tfbyv.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bin.tfepx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bin.tfmew.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bin.tfmvo.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -2090,6 +2114,7 @@
 ||bin.tfwad.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bin.tfwgy.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||binancegolds.app^$dnsrewrite=NOERROR;A;34.102.218.71
+||binancetrust.bond^$dnsrewrite=NOERROR;A;34.102.218.71
 ||binarycent.mobi^$dnsrewrite=NOERROR;A;34.102.218.71
 ||binbimarket.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||binbmarket.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -2230,6 +2255,7 @@
 ||bitcorecrypto.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bitcorem.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bitcores688.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||bitcrptyd.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bitdace.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bitdas1688.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bitdas19188.top^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -2400,11 +2426,13 @@
 ||bkhcoin.us^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bkubsob.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bla01.icefjp.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||blackbock.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||blackstone.bar^$dnsrewrite=NOERROR;A;34.102.218.71
 ||blackstone.city^$dnsrewrite=NOERROR;A;34.102.218.71
 ||blackstone.zjdqgjj.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||blance.aredefiar.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||blingstar168.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||bliss86.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bliss97.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bljsyl.cjqm8.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bllather.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -2708,6 +2736,7 @@
 ||byextw1.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||byextw3.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bylun.xenochip.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||byoqzp.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||byqzeexs.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||byrofna.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||bytang.qianx.run^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -2948,6 +2977,7 @@
 ||cexcoin.org^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cexcoins.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cexio.link^$dnsrewrite=NOERROR;A;34.102.218.71
+||cexstaka.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cexstakin.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cexstakinge.loan^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cextvcoin.vip^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -2978,6 +3008,7 @@
 ||chainpulsekz.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||chainpulsenb.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||chainpulsenl.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||chainpulsenu.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||chainpulsenz.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||chairishasia.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||chairishasia.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -2997,6 +3028,7 @@
 ||chekl.acp-tw.info^$dnsrewrite=NOERROR;A;34.102.218.71
 ||chekl.acp-tw.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||chenghong.warrior-designer.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||chiakishop.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||chianimal.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||chibak.exchange04.online^$dnsrewrite=NOERROR;A;34.102.218.71
 ||chibak.exchange10.online^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3051,6 +3083,7 @@
 ||citicsfx.azureedge.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||citihkg.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||citytradkzn.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||cjlogistics-asia.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cjone-style-stores.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ck-bitnova.lol^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ck-coinmcap.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3336,6 +3369,7 @@
 ||condo1.icu^$dnsrewrite=NOERROR;A;34.102.218.71
 ||conguhs.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||conking-wiishis.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||conprotrade.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cons.modalysts.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||contimee.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||contractda.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3492,8 +3526,10 @@
 ||crypto5138.apexcoins.online^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cryptobch.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cryptobdata.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||cryptobopz.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cryptobtx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cryptobtx.net^$dnsrewrite=NOERROR;A;34.102.218.71
+||cryptocarbom.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cryptocove-pro.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cryptocoveke.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cryptocoveoep.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3578,6 +3614,7 @@
 ||cxminne.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cxmtradingtw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cxmusltd.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||cxonene.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cxtopsd.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cya.acybra.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||cya.cybra.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3683,9 +3720,11 @@
 ||dac4v8p3gu6i2.cloudfront.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dacc.musicxoin.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dacforex.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||daddeeshop-boutique.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||daddeeshop-loft.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||daddeeshop-street.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||daddeeshop-studio.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||daebrarshop-assortment.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||daebrarshop-bargain.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||daebrarshop-commodity.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||daebrarshop-coupon.shop^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3696,6 +3735,7 @@
 ||daebrarshop-voucher.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||daedrarshop-basket.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||daedrarshop-gadget.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||daedrarshop-royal.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||daedrarshop-trendy.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dafecred.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dafesx.vip^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3756,6 +3796,7 @@
 ||dashit.one^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dasxinplnqoikij.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||databasetiippaem.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||datadrivenguab.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||datadrivenjak.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||datahubpro.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||datahubpro.vip^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3864,6 +3905,7 @@
 ||dealloop-plazax.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dealorashop-offers.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dealshaker.cloudnfla.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||dealshakerk-shop.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dealshakksshop.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dealshakksshopps.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dealwhole.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3874,6 +3916,8 @@
 ||dearndefi.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dearndefi.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dearnnode.cc^$dnsrewrite=NOERROR;A;34.102.218.71
+||debabbashop-luminous.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||debabbashop-opulent.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||debbaashop-factory.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||debbaashop-pavilion.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||deccred.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3927,6 +3971,7 @@
 ||degnsctc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||degnscvc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||degnsczc.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||dehugerforex.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||delenzing.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||delmirashop-dock.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||delmnrashop-boutique.store^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -3943,6 +3988,7 @@
 ||dentsu9999.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dentsues.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||deploybudf.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||deploybuds.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||deposit.ktpoptuigonx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||depthskins.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dercte.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -4148,6 +4194,7 @@
 ||dobest.icrowntradecentertw.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dobest.icrowntradetwcenter.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||docobuyshop.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||docobuytw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||docoectw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||docoshopec.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||docoshoptw.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -4259,6 +4306,7 @@
 ||download.tsxpor.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||download.yexcloud.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||downloadbingx.waonjinzai.top^$dnsrewrite=NOERROR;A;34.102.218.71
+||downloadtop.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||downs.cryptogot.asia^$dnsrewrite=NOERROR;A;34.102.218.71
 ||downs.qiaoanjin.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dows.cryptoge.asia^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -4376,6 +4424,7 @@
 ||dytwdl.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dzctv3.ebooksvip.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||dzengiab-tw.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||dzengiaba-tw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||e-digitsa.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||e-digitsc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||e-digitsq.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -4563,6 +4612,7 @@
 ||epoch-exchange.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||epochcoindex.online^$dnsrewrite=NOERROR;A;34.102.218.71
 ||epochcoindex.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
+||eqaw.bqeqaw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||eqb.nexus-trade.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||equitradecl.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||equitynexakt.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -4704,6 +4754,7 @@
 ||exbybitaitwa1.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||exbybitaitwwa.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||exbybitaxe.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||exbybitaxeaab-twa.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||exbybitaxeab-tw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||excalibur.financesnew.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||excdbag.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -4939,6 +4990,7 @@
 ||fg.mkads.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fg888.becs888.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fgafga.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||fgdpmx.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fgsw.gfweu.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fh01.dfint.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fhgkdbf.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -5068,6 +5120,7 @@
 ||force.firstrande88.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fordealline.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fordealmerchant.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||fordealq.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fordealtwshop.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fordealtwstore.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||forex-shop-z.icu^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -5092,6 +5145,7 @@
 ||fotune.synergyten.online^$dnsrewrite=NOERROR;A;34.102.218.71
 ||foxbit-tw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fparagonmart-cart.store^$dnsrewrite=NOERROR;A;34.102.218.71
+||fpavanteer.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fpavanti.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fpmarketsltd.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fqmin.cc^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -5174,7 +5228,9 @@
 ||futuremakersok.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||futurfftin.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||futurfftln.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||futuruxy.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||futuures.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||fuutures.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fuyuantrupick-tw.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fuyujade.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||fuyutjade.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -5382,6 +5438,7 @@
 ||gdguoxue.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||gdp369.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||gdsafk.meekee.top^$dnsrewrite=NOERROR;A;34.102.218.71
+||gdsjhe.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||gdw9999.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||geamlndt.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||geamlne.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -5587,6 +5644,7 @@
 ||goldtradetwgc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||goldtradetwxgc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||goldvg.top^$dnsrewrite=NOERROR;A;34.102.218.71
+||goldxautw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||goleaderfx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||gomarketshk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||gomarkfex.cc^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -5830,6 +5888,7 @@
 ||h5.byyp.life^$dnsrewrite=NOERROR;A;34.102.218.71
 ||h5.ccxwh.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||h5.cexuary.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||h5.chomw.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||h5.cjkisck.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||h5.cjkiscl.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||h5.cjkiscq.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -5894,6 +5953,7 @@
 ||h5.fallsupply.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||h5.fdextf.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||h5.fdoigjf.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||h5.finipro-api.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||h5.fmailvip.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||h5.forex-hk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||h5.forexprohome.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6105,6 +6165,7 @@
 ||hangcheng1688.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hantec.fasc.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hantec.goldstar.asia^$dnsrewrite=NOERROR;A;34.102.218.71
+||hanyuaninvestment.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hao-rikka.live^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hao2022.club^$dnsrewrite=NOERROR;A;34.102.218.71
 ||happy-ecommercetw.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6126,6 +6187,7 @@
 ||hav8808.hjt777.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||haz8808.hjt777.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hb.gaogaoingb.cn^$dnsrewrite=NOERROR;A;34.102.218.71
+||hbcapitals.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hbex8.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hbex88.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hbexpro.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6140,6 +6202,7 @@
 ||hd99.hende88.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hdassets.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hdbsf.buzz^$dnsrewrite=NOERROR;A;34.102.218.71
+||hduisk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hdzjforextw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||headstock8.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||healpicrdx.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6247,6 +6310,7 @@
 ||hk.6660125.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hk.cansinobio-pe.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hk.citics5339.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||hk.citics5778.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hk.citics7227.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hk.macrohkfx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||hk.sinovac-p.top^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6522,6 +6586,7 @@
 ||ibibifc.org^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ibitminepool.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ibkrspro.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||ibrxd.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ic-enino.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ic-programex.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ic-programrd.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6549,6 +6614,7 @@
 ||icplexc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||icplexz.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||icrowncenterga.top^$dnsrewrite=NOERROR;A;34.102.218.71
+||icryptowallets.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ictrglobalst.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ictwex.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ictwex.top^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6597,6 +6663,7 @@
 ||iffepu.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||iffepw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||iffepx.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||ifservecoinapp.cyou^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ig-coin.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ig-www.jingxcn.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ig.azureedge.net^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6632,6 +6699,7 @@
 ||ikengroup.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ikoboxtrading.club^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ikoboxtrading.lat^$dnsrewrite=NOERROR;A;34.102.218.71
+||ikoboxtrading.my^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ikoboxtrading.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||illumfxs.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||illuminatimarkets.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6805,6 +6873,7 @@
 ||iuxecoin.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||iuxecredit.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||iuxhub.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
+||iveihi.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ivkfuobfugmail.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ivorqanlex.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||iwc6688.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6813,6 +6882,8 @@
 ||ixwrt.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||j1800.jinltw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jack.qsmack.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||jad-bid.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||jade-bid.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jaden.tronim.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||janvanbruggen.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||japanhooah5ab.uk^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6961,6 +7032,7 @@
 ||ju888.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jubicoins.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jubiuikk.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||juchao.live^$dnsrewrite=NOERROR;A;34.102.218.71
 ||judson.mgraw-dest.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jue.zdmya.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jufh5w8v.8hmf5syqfbs.cc^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -6983,6 +7055,7 @@
 ||jwcodgal.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jx.hdsnbf.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jx9006.club^$dnsrewrite=NOERROR;A;34.102.218.71
+||jxlo-yov.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jxypshopcart.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jys.aixsshop.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||jyshop66.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -7056,6 +7129,7 @@
 ||kay.egsstarten.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kay.egsstartus.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kb.mapqlc.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||kberez.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kbeyc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kcbs.synachip.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kceonetengt.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -7101,6 +7175,7 @@
 ||kevraesa.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kevranry.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kevraogu.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||kevraqms.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kevratv.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kevraukn.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kevravtx.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -7135,6 +7210,7 @@
 ||khtron.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||khursit.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||khurttrus.cc^$dnsrewrite=NOERROR;A;34.102.218.71
+||kibirc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kic.blacksip.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kimi-ai.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kimi-blue.top^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -7192,6 +7268,7 @@
 ||kpaxxxyn.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kpqwoe.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kpxios.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||kqvxbqp.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kqvxjfk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kqvxrzk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kr.mekrio.tw^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -7237,6 +7314,7 @@
 ||kuan.seagensyer.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kuangchun.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kuangjiyunii.org^$dnsrewrite=NOERROR;A;34.102.218.71
+||kuangluo.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kuantokustastoretw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kuantokustatwstore.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||kucion.io^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -7290,6 +7368,7 @@
 ||landbrt.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||landvtb.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||landxjd.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||lannewworldtw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||lanqikeji.pro^$dnsrewrite=NOERROR;A;34.102.218.71
 ||lanqikeji.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||lanutlpaa.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -7723,6 +7802,7 @@
 ||m.bitgin.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||m.bitgopros.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||m.bitinan.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||m.bitinar.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||m.bitorxglobal.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||m.bitorxglobalex.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||m.bitory.lol^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -7940,6 +8020,7 @@
 ||m.k69937.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||m.k75119.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||m.k82997.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||m.k85973.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||m.k937765.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||m.k9866.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||m.k9866.vip^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -8330,6 +8411,7 @@
 ||marketmindinvestments.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||marketovq.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||marketovt.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||marketproaspin.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||markets-shop.fun^$dnsrewrite=NOERROR;A;34.102.218.71
 ||markets-shop.site^$dnsrewrite=NOERROR;A;34.102.218.71
 ||markets-shop.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -8354,6 +8436,7 @@
 ||marktsphere.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||marovelina.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||marquelo.vip^$dnsrewrite=NOERROR;A;34.102.218.71
+||martfamilydustry.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||martfamilyshop.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||martfamilyy.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||martfordeal.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -8407,6 +8490,7 @@
 ||mcnopros.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mcodgal.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mcprime.org^$dnsrewrite=NOERROR;A;34.102.218.71
+||mcprimehub.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mcprimemax.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mcq570.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mcquacapital.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -8490,6 +8574,7 @@
 ||merchant.lcnycoinnn.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||merchant.mkrcoindlg.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||merchant.mkrcoinlodsn.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||merchant.soialwindmxex.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||merchantpc.tw-chanbrothers.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||merchants.dyshangcheng.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||merchants.omgvip888.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -8585,6 +8670,7 @@
 ||micronss.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||micronst.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||micronsz.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||micronus.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||midashk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||midcipro.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||miesnajean.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -8619,8 +8705,11 @@
 ||mitradeop.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mitradesweb.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mitradeswebs.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||mitradetiw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mitradeword.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mivaroexchangen.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||mivelleshop-magnolia.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||mivelleshop-pergola.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mivelleshop-promenade.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mivxvx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mix6acc4d816de21.baseeotc.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -8783,6 +8872,7 @@
 ||moonwelfi.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||morathenquilyon.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||moro.yasenfinancial.live^$dnsrewrite=NOERROR;A;34.102.218.71
+||morpolido.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mortoken.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||morvathenquillia.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||morxcfg.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -8827,6 +8917,7 @@
 ||mtdroppship.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mthowmai.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mtita.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||mtmarketspro.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mtnxohzineno.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mts.yidings.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||mtsfinances.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -9189,6 +9280,7 @@
 ||nodizcl.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||nonkycvp.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||nordfxtw.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||normalizationcenter-pearl.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||northstarhua.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||not.sanfmore.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||not.sihaipoe.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -9210,6 +9302,7 @@
 ||npwamz.tlb.eskskey.cn^$dnsrewrite=NOERROR;A;34.102.218.71
 ||nqjx.ytngrea.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ns0728.discover0626.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
+||nscaletaiwantw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||nsddb.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||nsdkgz.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||nsh.ruywis.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -9412,6 +9505,7 @@
 ||oni618.gm1788.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||onleswebs.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||onlinejdw.cc^$dnsrewrite=NOERROR;A;34.102.218.71
+||onlinejp.icu^$dnsrewrite=NOERROR;A;34.102.218.71
 ||onlineshopbc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||onlinesvip.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||onlychain.hnnlrs.cn^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -9422,6 +9516,7 @@
 ||ooo.icmarkets.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ooo1.danimabiddns.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ooo1688.gseshong.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||ooo1688.gseshonq.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ooo1688.gsetrades.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ooo1688.gsety.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ooo2.danimabiddns.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -9518,6 +9613,7 @@
 ||ottergenbuwerc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ottergenbuwers.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||oud.genesbo.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||oudcl.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||oufoxtw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||oumvcoqzqkvtumh.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ounewrtszy.cc^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -9584,6 +9680,7 @@
 ||panterav2.citrinecatering.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||par-bot5.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||paradigmcapitalholdings.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||partners.icenergys.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||parvenu.parvenuco.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||parvenu.parvenume.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||parvenu.parvenunow.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -9661,6 +9758,7 @@
 ||pcmcnet.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||pcmnets.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||pdforex.co^$dnsrewrite=NOERROR;A;34.102.218.71
+||pdkhtse.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||pdoraafx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||pe3.ctrintel.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||pe599.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -9870,11 +9968,14 @@
 ||priderockmarket.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||priderocktw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||prienetraffix-avenue.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||prienetraffix-central.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||prienetraffix-galleria.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||prienetrenz-bloom.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||prientraffix-boutique.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||prientraffix-dealer.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||prientraffix-emporium.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||prientraffix-retailer.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||prientraffix-showroom.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||prientraffix-vendor.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||primeblock-trading.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||primenestshop-boutique.store^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -9886,6 +9987,7 @@
 ||primenestshop-plazax.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||primenestshop-quality.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||primenestshop-retail.store^$dnsrewrite=NOERROR;A;34.102.218.71
+||primenestshop-ruby.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||primenestshop-showcase.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||primetraffic-arcade.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||primetraffic-atrium.shop^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -9952,6 +10054,7 @@
 ||pscxx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||psdjks.art^$dnsrewrite=NOERROR;A;34.102.218.71
 ||psdtyh.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||psxajb.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ptopet.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ptoyeus-extu.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ptpro.app^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10030,6 +10133,7 @@
 ||qingxinweidainvestor.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||qirione.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||qirionk.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||qiru.eu.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||qiuivideo.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||qj.ornitnd.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||qjtxm.curaxchip.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10138,6 +10242,7 @@
 ||quwtion.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||qv8h1qpa.myhtau.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||qvt6938.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||qvxzpl.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||qw.birettzeshopes.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||qw.forify.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||qw168.top^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10242,6 +10347,7 @@
 ||remote-one.it.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||renderenlss.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||renewflowsystems.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||rentscomp.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||rentscomp.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||reservemask.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||resolv.tw^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10266,6 +10372,7 @@
 ||richucpe.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||rinfxt.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||riot-pro.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||ripio-ex.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ripio-por.club^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ripio-pro.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||risedatatech.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10349,6 +10456,7 @@
 ||rooyytallhx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||rore.51hlk.sbs^$dnsrewrite=NOERROR;A;34.102.218.71
 ||rosevip.app^$dnsrewrite=NOERROR;A;34.102.218.71
+||rosevip.one^$dnsrewrite=NOERROR;A;34.102.218.71
 ||rougefins.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||roupox.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||route.qdjbfd.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10382,6 +10490,7 @@
 ||rtxworld.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ru.kmdjef.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||rubylaneshop.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||rugeiu.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||rugfhuni.icu^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ruibidowns.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ruix336da.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10497,6 +10606,7 @@
 ||samcuicyetuetewa.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||samcuicyousfhso.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||samcuifupozqxty.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||samcuiopjmhgvb.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sands558.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sands568.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sandstonea.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10669,6 +10779,7 @@
 ||seveshop-bazaar.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sex.sorrrssex.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sex6888.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||sexbakbna.eu.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sexvip1001.eu.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sexvip1003.eu.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sexy6688.love^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10727,6 +10838,7 @@
 ||sgx7788.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sgx88888.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sgxstw.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||sgxtrader.cfd^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sh.uqjvka.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||shangyue128.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||shangyue6618.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10788,6 +10900,7 @@
 ||shop.yd-shop.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||shop1120.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||shop1121.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||shop1124.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||shop168.pro^$dnsrewrite=NOERROR;A;34.102.218.71
 ||shop168.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||shop2122.shop^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10901,6 +11014,8 @@
 ||silkvip.website^$dnsrewrite=NOERROR;A;34.102.218.71
 ||silkvip.work^$dnsrewrite=NOERROR;A;34.102.218.71
 ||silkvip.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
+||sillk-c.cc^$dnsrewrite=NOERROR;A;34.102.218.71
+||sillk-i.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sillk-s.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||silverlionex.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||silverlionsec.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -10949,6 +11064,7 @@
 ||skywateronboarding.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||skywateronboardinga.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||skywateronboardingb.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||sld.cafe^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sld.wang^$dnsrewrite=NOERROR;A;34.102.218.71
 ||slsauezyes.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||slss258.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11009,12 +11125,14 @@
 ||sonnet9.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||soph.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sophisticatedcommerce-arcade.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||sophisticatedcommerce-aura.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sophisticatedcommerce-central.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sophisticatedcommerce-corner.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sophisticatedcommerce-discount.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sophisticatedcommerce-emporium.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sophisticatedcommerce-gallery.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sophisticatedcommerce-outlet.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||sophisticatedcommerce-treasure.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sorqelavin.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sotnssssvvvvvip.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||soulmatec.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11120,6 +11238,7 @@
 ||starmineac.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||start.php^$dnsrewrite=NOERROR;A;34.102.218.71
 ||startraderfex.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||starwavefx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||starwvr.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||stategridchina.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||std.atttt.art^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11134,6 +11253,7 @@
 ||stellarcxv.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||stellarrnt.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||stellarx-xa.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||stellarx-xb.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||stellarx-xc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||stelyratradehub.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||stelyratradehubloen.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11167,6 +11287,7 @@
 ||store.otmall.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||store.tkmallbuy.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||storelinio.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||storetkcc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||stormgainsr-tw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||stormgaint-tw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||stormgaintw-tw.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11216,6 +11337,7 @@
 ||suncity.bz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||suneasybuy.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||sunerca.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||sunercs.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||suninginvite.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||suopcpas.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||supbnv.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11330,6 +11452,7 @@
 ||syungomart.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||syungoshop.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||syxiaozi.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||sz.bbvdvs.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||szehope.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||szehopes.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||szfundpro.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11385,6 +11508,7 @@
 ||t.obitazr.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||t.obitbwy.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||t.obitdqx.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||t.obitfxa.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||t.obitgqz.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||t.obitjwb.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||t.obitnuj.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11466,6 +11590,7 @@
 ||tb01.vtetftradex.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tb657.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tb815775.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
+||tbase-otc.site^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tbcccoin.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tbdsasds.vipshopbuy.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tbfs38.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11522,6 +11647,7 @@
 ||techviaq.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||techviaw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tedhk.online^$dnsrewrite=NOERROR;A;34.102.218.71
+||teicyeox.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tem.bakzaus.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||templetonpoqm.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tems-trade.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11666,6 +11792,7 @@
 ||tikmalles.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tikmallfjl.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tikoaes.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||tiktmaliad.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tiktmalicd.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tiktmallmd.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tiktok-app.pics^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11701,6 +11828,7 @@
 ||titanwde.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||titanzxle.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tiwan.diwua.cyou^$dnsrewrite=NOERROR;A;34.102.218.71
+||tixopecs.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tjyl888.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tk-am.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tk-appdownloads.sbs^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11744,6 +11872,7 @@
 ||tm.fu2225.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tmall26587.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tmall3936.vip^$dnsrewrite=NOERROR;A;34.102.218.71
+||tmall6152.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tmall96733.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tmallsh.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tmalltmsh.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11757,6 +11886,7 @@
 ||tmhuhl.cn^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tmionline-tw.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tmoonline-tw.cc^$dnsrewrite=NOERROR;A;34.102.218.71
+||tmotorssla.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tmsr.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tmsz.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tmtg2.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -11988,6 +12118,7 @@
 ||traweb3.me^$dnsrewrite=NOERROR;A;34.102.218.71
 ||traweb3.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||traweb3.top^$dnsrewrite=NOERROR;A;34.102.218.71
+||treasurieshpn.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||treasury6.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||treasurybolw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||treasuryseno.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12051,6 +12182,7 @@
 ||truistex.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||trump-pro.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||trumpeuswap.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||trumpsfund.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||trumpueth.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||trusmedica.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||trusora.xin^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12096,6 +12228,7 @@
 ||tsmcsi.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tsmcxc.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tsmcxx.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||tsmeck.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tsmosl.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tsmoxc.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tspro.pro^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12159,6 +12292,7 @@
 ||tw-itic.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw-live-rates.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw-lsg001.cc^$dnsrewrite=NOERROR;A;34.102.218.71
+||tw-luxormining.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw-mercadolibreacb.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw-mercadolibreshoplat.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw-onlineshopb.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12229,6 +12363,7 @@
 ||tw.kamikiclub.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw.kerynslqumall.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw.kurunoudxm.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||tw.liangyua.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw.maidaivm.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw.merrilllynch.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw.mgkm.top^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12279,6 +12414,7 @@
 ||tw.xadro.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw.xmnner.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw.yd-mall.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||tw.yoiqvideo.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw.yqweitsoi.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw.yueaxin.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||tw.yusokang.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12395,6 +12531,7 @@
 ||twb.ibm999.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||twbellemaison.app^$dnsrewrite=NOERROR;A;34.102.218.71
 ||twbellemaison.shop^$dnsrewrite=NOERROR;A;34.102.218.71
+||twbellemaisonshop.app^$dnsrewrite=NOERROR;A;34.102.218.71
 ||twbellemaisonshop.asia^$dnsrewrite=NOERROR;A;34.102.218.71
 ||twbtch.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||twc666.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12445,6 +12582,7 @@
 ||twshop-shopnow.store^$dnsrewrite=NOERROR;A;34.102.218.71
 ||twshopify-lat.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||twshopmercadolibre.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||twshopripley.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||twstoreocado.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||twsubito.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||twt.tncnercer.top^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12509,6 +12647,7 @@
 ||u8558.loves5288.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||u8ane.bachelor.live^$dnsrewrite=NOERROR;A;34.102.218.71
 ||u8b2j.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
+||ub-aei6.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ub3.gra-fin.co^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ubcoinsu.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||ubsexgc.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12738,6 +12877,7 @@
 ||uvvtvideo.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||uwjhqidv.gensparkspace.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||uwt11ldf6cy6.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||uxux88.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||uxyob.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||uyrpbnds.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||v.992kky.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12846,6 +12986,7 @@
 ||vexus.y-i.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vfamwqwr.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vfgroups.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||vgstyrwd.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vh.gdhcuwa4.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vhwovyhsopai.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||viatrisgroup.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12928,6 +13069,7 @@
 ||vipsclean.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vipscun.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vipsilence.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||vipsiocles.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vipslloes.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vipstwmall.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||viptikonline.cc^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -12962,6 +13104,7 @@
 ||vmallshop.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vmalltw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vnasnessoaxvrber.org^$dnsrewrite=NOERROR;A;34.102.218.71
+||vnief.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vnn18.goodluck988.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vns.671030.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||vns.xi559.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -13299,6 +13442,7 @@
 ||web.downloadgiochipc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.dt111.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.dt789.top^$dnsrewrite=NOERROR;A;34.102.218.71
+||web.egmatrix.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.euroyal.org^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.exponent.com.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.ezskj.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -13320,6 +13464,7 @@
 ||web.goldmines.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.goldmines.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.hanlve-touzi.tw^$dnsrewrite=NOERROR;A;34.102.218.71
+||web.hanlve.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.hietungos.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.hszs837.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.icdxvs.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -13366,6 +13511,7 @@
 ||web.wwccoin-pmn.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.wwccoinpljifw.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.wwccoinpwovjiw.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||web.wwcoin-pki.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.xautrade.life^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.yd-shop.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||web.yleswissd.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -13445,6 +13591,7 @@
 ||welfare-lottery.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||wellingtonfiinancial.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||welove777.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||welqorani.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||welqoravin.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||welseexchange.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||wenmx.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -13611,6 +13758,7 @@
 ||womenshop-udq9ueyb.manus.space^$dnsrewrite=NOERROR;A;34.102.218.71
 ||wooahzc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||wooaqfn.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||wooavjk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||work4bit.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||workcplacsl.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||workplaveru.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -13695,6 +13843,7 @@
 ||wwb.magendatong.fit^$dnsrewrite=NOERROR;A;34.102.218.71
 ||wwbbit.txnnezsf.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||wwe.weduoi.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||wwfgold.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||wwgx2.wexfc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||wwheyue.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||wwj.atcqt.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23328,7 +23477,9 @@
 ||xau.tasman.lat^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xau.yunzs.live^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xaubit.info^$dnsrewrite=NOERROR;A;34.102.218.71
+||xaugoldfx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xaugoldtw.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||xaurumtech.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xautrade.yunzs.live^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xautwx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xavendrosique.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23394,6 +23545,7 @@
 ||xinzimei666.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xiokdmgsus.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xjpj3h.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
+||xkcbabnglobala.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xlbitbankk.oo25.icu.cdn.cloudflare.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xlogb.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xmbrokerfxfx.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23434,6 +23586,7 @@
 ||xrp.web.baibaifakai5.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xrp.web.webbai8.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xs.jdjsfnsd.top^$dnsrewrite=NOERROR;A;34.102.218.71
+||xs.jhdnssf.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xs0ie.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xt-z8x1.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xt.fbctspc.cn.cdn.cloudflare.net^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23506,6 +23659,7 @@
 ||xxgalaxy.info^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xxhzyz.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xxmpro.ai^$dnsrewrite=NOERROR;A;34.102.218.71
+||xxuhqdhi.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xy.psby168.shop^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xy.yunff34.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||xy112.psby118.top^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23591,8 +23745,10 @@
 ||yh-vip.club^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yh777.mercuryy1357.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yh88888.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
+||yhbnmk.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yhsaalobbfs.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yhsaalosbbf.cc^$dnsrewrite=NOERROR;A;34.102.218.71
+||yhsasalobf.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yhty.lepfzhh.cn^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yhyhct.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yi-hui-go.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23707,6 +23863,7 @@
 ||yuhangewg.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yuiraj.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yujpon.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||yulbiitj.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yullbiitc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yumtjade.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yundaccumulatio.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23724,6 +23881,7 @@
 ||yuykhbsajxe21.cc^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yw.bonaza.asia^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yxband.fun^$dnsrewrite=NOERROR;A;34.102.218.71
+||yxiekcs.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yxmalls.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yxnet002.bx66cs.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||yxnet005.bx66cs.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23755,13 +23913,17 @@
 ||z880.8legend.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||z8eap.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||z93563.xyz^$dnsrewrite=NOERROR;A;34.102.218.71
+||za.zxsdf.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||za1or-fever.store^$dnsrewrite=NOERROR;A;34.102.218.71
+||za1or-fore.online^$dnsrewrite=NOERROR;A;34.102.218.71
+||za1or-gofo.online^$dnsrewrite=NOERROR;A;34.102.218.71
 ||za1ora-so.online^$dnsrewrite=NOERROR;A;34.102.218.71
 ||za1ora-tw.online^$dnsrewrite=NOERROR;A;34.102.218.71
 ||za1orfun.online^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zack-zoine.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zack-zonie.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zactiteon.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||zaifjbu.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zaifrhe.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zaifube.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zal0r-fore.online^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23812,6 +23974,7 @@
 ||zentocts.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zentodmc.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zentoivl.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||zentorhi.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zentoshj.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zentraxbe.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zentx-prs.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23862,6 +24025,7 @@
 ||zgjrqhjysvip2-jrioi.ondigitalocean.app^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zgkc.fun^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zgqncxgw.cc^$dnsrewrite=NOERROR;A;34.102.218.71
+||zgrs633.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zgtgnr.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zh.aliexp-app.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zh.businessoperations.cc^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23956,12 +24120,14 @@
 ||zkfwp.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zksbqes.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zlrshop886.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||zltxoort.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zlutfx.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zlxzhsotw.pro^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zn9.sales0-mall.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zodiacmine.org^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zolo.tw^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zolquarenthima.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||zolziewf.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zomtoweieln.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zonemax.vip^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zoniwom.com^$dnsrewrite=NOERROR;A;34.102.218.71
@@ -23988,6 +24154,7 @@
 ||zxc.getheck.com^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zxc.helox.top^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zxmcaukjenq.com^$dnsrewrite=NOERROR;A;34.102.218.71
+||zxqhm.z11.web.core.windows.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zy.qrsma.cn^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zy16888.net^$dnsrewrite=NOERROR;A;34.102.218.71
 ||zy1928.com^$dnsrewrite=NOERROR;A;34.102.218.71
