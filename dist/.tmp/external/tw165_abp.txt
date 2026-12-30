@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! Title: LowTechFilter TW165 abp
-! Version: 2026.1229.3
+! Version: 2026.1230.2
 ! Expires: 1 hour
 ! Homepage: https://t.me/AdBlock_TW
 ! ----------------------------------------------------------------------
@@ -673,6 +673,7 @@
 ||abroad-nnh5.fengyatech.top^
 ||abunshop.com^
 ||abunshope.com^
+||abvdu.com^
 ||ac.88.fotmc.net/^
 ||ac.dferew.cc^
 ||ac5888.rgztw.com/^
@@ -1020,9 +1021,11 @@
 ||alsdaklmlxzc.yuanpupak.com^
 ||alsetmarkets.com^
 ||altitude.haaln.com/login^
+||altitudebpt.com^
 ||altitudebtk.com^
 ||altitudefeh.com^
 ||altitudejjf.com^
+||altitudemyd.com^
 ||altobb.net/^
 ||altrmedicp.com^
 ||alx.iaglim.com^
@@ -1190,6 +1193,7 @@
 ||apexglobal-go.store^
 ||apexglobal-inventory.shop^
 ||apexglobal-marketplace.shop^
+||apexglobal-merchandise.shop^
 ||apexglobal-pavilion.shop^
 ||apexglobal-portal.shop^
 ||apexglobal-retail.shop^
@@ -1197,6 +1201,7 @@
 ||apexglobal-showcase.store^
 ||apexglobal-showroom.shop^
 ||apexglobal-trader.shop^
+||apexglobal-variety.shop^
 ||apexglobal-wholesale.shop^
 ||apexhuangjin.top^
 ||apgo88.com^
@@ -1384,6 +1389,7 @@
 ||app.dmlpoi.top/dmlpoi/^
 ||app.dmtapp.com/v/ljrei^
 ||app.dnkhutre.vip^
+||app.doktusrsr.vip^
 ||app.down2.cyou^
 ||app.downdexingyuaninveste.com^
 ||app.downfuyumknm.com^
@@ -1518,6 +1524,7 @@
 ||app.hklxau.cc^
 ||app.hknurrd.vip^
 ||app.hktpdn.com^
+||app.hktudryt.vip^
 ||app.hktuetw.vip^
 ||app.hkturtjp.vip^
 ||app.hkurdtw.vip^
@@ -1593,6 +1600,7 @@
 ||app.jrafxo.com/^
 ||app.jrxaus.cc^
 ||app.jsdfugd.com^
+||app.juykjqjv.com^
 ||app.jwuvbc.top/jwuvbc/^
 ||app.jyuxww.top/jyuxww/^
 ||app.k-expro.net^
@@ -1857,6 +1865,7 @@
 ||app.tueosr.com^
 ||app.tueswn.com^
 ||app.tusetr.com^
+||app.tuxhomi.com^
 ||app.tw-pro.vip^
 ||app.twuita.com^
 ||app.twutcenter.com^
@@ -1942,6 +1951,7 @@
 ||app.xpsturs.com^
 ||app.xpstwes.com^
 ||app.xsib.top^
+||app.xsuycx.com^
 ||app.xuopaxs.com^
 ||app.xvjruhqweqg.com^
 ||app.xxhxlq.tw^
@@ -2012,6 +2022,7 @@
 ||appskqtat3fihbjy.jiabohao.com^
 ||appvip.7ebit.vip/^
 ||appwap.futurex-vip.com^
+||appx.stote1.vip^
 ||aprmarkets.com/^
 ||apuur.com^
 ||apyjly.jfbdesa.com^
@@ -2073,6 +2084,7 @@
 ||as888.invstexo.net/^
 ||as888.invstexo.net^
 ||as88vip.tw-gra.info^
+||asalexlabas.com^
 ||ascend-code.com^
 ||ascend6.twmoxy.cc^
 ||ascend9.twmoxy.xyz^
@@ -2135,6 +2147,7 @@
 ||asmattgo.com^
 ||asn.hubcultures.com^
 ||aspinmarketsmt.com^
+||aspinmtmarket.com^
 ||aspinprocrm.com^
 ||aspinproplus.com^
 ||aspropex.com^
@@ -2276,6 +2289,7 @@
 ||axynfinance.com^
 ||axynfinancegroup.com^
 ||ayuanta.site^
+||az.hgbbdsf.top^
 ||az2.asi-tw.com/^
 ||az6rxm.com^
 ||az888.invstexo.net^
@@ -2644,6 +2658,7 @@
 ||bin.tfepx.com^
 ||bin.tfmew.com^
 ||bin.tfmvo.com^
+||bin.tfndp.com^
 ||bin.tfqmt.com^
 ||bin.tfrfv.com^
 ||bin.tfwad.com^
@@ -2994,6 +3009,7 @@
 ||blackstone.bar^
 ||blackstone.city^
 ||blackstone.zjdqgjj.com^
+||blaeoces.com^
 ||blance.aredefiar.com^
 ||blingstar168.com/#/login^
 ||blingstar168.com/^
@@ -3072,6 +3088,7 @@
 ||bodhisattva.kkdaiday.com/^
 ||bodhisattva.kodakby.com/^
 ||bofxi.online^
+||boguysplo.com^
 ||boj05o0ln2b4.com^
 ||bojin16888.cn^
 ||bonanza-aa.online^
@@ -3109,6 +3126,7 @@
 ||booking.kljeqw.cc^
 ||booking.oeutr.cc^
 ||booking.ojqtm.vip^
+||booking.outqp.vip^
 ||booking.twoqtt.com^
 ||booqiang.com^
 ||booster.harvestplus.xyz^
@@ -3161,6 +3179,7 @@
 ||branbibi03.xin88c.net^
 ||branchtwtps.mystrikingly.com/^
 ||brandyv.com/^
+||brefsz.com^
 ||brezto.fun^
 ||brezto.xin^
 ||bria.coinone.website/#/^
@@ -3432,6 +3451,7 @@
 ||c2clbx.com^
 ||c2cmez.com^
 ||c2csaf.com^
+||c2csdfe.com^
 ||c2cvwh.com^
 ||c2cxvip.com^
 ||c2cxvips.com^
@@ -3679,7 +3699,9 @@
 ||cexio.link^
 ||cexstaka.com^
 ||cexstakin.cc^
+||cexstakinga.men^
 ||cexstakinge.loan^
+||cexstakk.com^
 ||cextvcoin.vip^
 ||cf.09bet.cc/Home/run/index.html^
 ||cf.09bet.cc/home/user/index.html^
@@ -3721,6 +3743,7 @@
 ||chairishasia.shop^
 ||chairishasia.xyz^
 ||challenge.ai.iqiyi.com^
+||chanbrothers-os.com^
 ||chaosac.com^
 ||chaosae.com^
 ||chaosam.com^
@@ -3804,6 +3827,7 @@
 ||ciglobal.me/#/^
 ||cihotzfl.cn^
 ||cinnext.com/^
+||cinp.top^
 ||cip2u.com^
 ||ciqxz.com/4qnz.app^
 ||cirtecmeid.com^
@@ -3874,6 +3898,7 @@
 ||cloudcart.tech^
 ||cloudemallshop.com^
 ||cloudmallbuy.com^
+||cloudtreasure.link^
 ||cls.mxtrad.net/regisder^
 ||cls168.top^
 ||cls169.top^
@@ -3918,6 +3943,7 @@
 ||cmex.fhefnpa.cn/indexcme.html^
 ||cmezoom.com^
 ||cmglevate.com^
+||cmilogf.com^
 ||cmivcp.com/^
 ||cmivpg.com/^
 ||cmmexc.club/main.html^
@@ -3963,6 +3989,7 @@
 ||coin-basepro.net^
 ||coin-bgettw.pro^
 ||coin-dnf.cc^
+||coin-gop.com/h5^
 ||coin-link.cc^
 ||coin-npc.cc^
 ||coin-store.vip^
@@ -4146,6 +4173,7 @@
 ||comxaut.cc^
 ||comxs.top^
 ||concordstock.com^
+||concordtrades.com^
 ||concorst.com^
 ||condo1.icu^
 ||conguhs.com^
@@ -4445,6 +4473,7 @@
 ||cwxibzs.com^
 ||cxgw06.cc^
 ||cxgw1.cc^
+||cxmaxxe.top^
 ||cxminne.cc^
 ||cxminne.top^
 ||cxmtradingtw.com^
@@ -4698,6 +4727,7 @@
 ||datadrivenjak.com^
 ||datahubpro.top^
 ||datahubpro.vip^
+||datahvortex.com^
 ||datahydru602.com^
 ||datahydru750.com^
 ||datahydru967.com^
@@ -4705,6 +4735,7 @@
 ||datahydruavl.com^
 ||datahydrudhj.com^
 ||datahydrudvb.com^
+||datahydrufjf.com^
 ||datahydrugcq.com^
 ||datahydrugcvy.com^
 ||datahydruhns.com^
@@ -4827,6 +4858,7 @@
 ||dearndefi.com^
 ||dearnnode.cc^
 ||debabbashop-luminous.shop^
+||debabbashop-lush.shop^
 ||debabbashop-opulent.shop^
 ||debbaashop-factory.shop^
 ||debbaashop-pavilion.shop^
@@ -4906,6 +4938,7 @@
 ||dentsu999.com^
 ||dentsu9999.com^
 ||dentsues.com^
+||deploybuag.com^
 ||deploybudf.com^
 ||deploybuds.com^
 ||deposit.ktpoptuigonx.com^
@@ -5152,6 +5185,7 @@
 ||dn.jrjys58.co.im/83^
 ||dnf8qp5ds93ne.cloudfront.net/4hon7b^
 ||dnf8qp5ds93ne.cloudfront.net^
+||doad.avantioe.com^
 ||dobest.icrowntradecentertw.top^
 ||dobest.icrowntradetwcenter.top^
 ||docobuyshop.com^
@@ -5298,11 +5332,13 @@
 ||download.goldcion.net/^
 ||download.goldcion.net^
 ||download.howwpc.com/indexHoward.html^
+||download.ikoboxtrading.sbs^
 ||download.jrycapp.com^
 ||download.kranken-pro.co^
 ||download.leegou.cc^
 ||download.mbtc.finance^
 ||download.mdkrncf.com/mt4^
+||download.orqavelyn.com^
 ||download.remltly.site^
 ||download.t123gabcr657.com^
 ||download.tsxpor.net^
@@ -5414,6 +5450,7 @@
 ||dv.vv6666.xyz^
 ||dvefjp.com^
 ||dveqha.com^
+||dvetr.com^
 ||dvewe4ekjkljp.cloudfront.net^
 ||dw.51zizhen.com/?id=vK2E^
 ||dw.al-fykj.com/s/0yeE^
@@ -5462,6 +5499,7 @@
 ||dzctv3.ebooksvip.com^
 ||dzengiab-tw.com^
 ||dzengiaba-tw.com^
+||dzengiadc-tw.com^
 ||e-digitsa.com^
 ||e-digitsc.com^
 ||e-digitsq.com^
@@ -5621,6 +5659,7 @@
 ||egmforex.asia/^
 ||egmh28ft.wphie.com^
 ||egoamadgo.com^
+||egtjuyky.cc^
 ||egtxry.7sme3u.com/dhzKN2^
 ||eh.xybeud.tw/appp990^
 ||ehgsnlticpi.top^
@@ -5689,11 +5728,13 @@
 ||enterpc24.com/xjlusos^
 ||entony1491.webnode.tw/^
 ||environmentb.systemdlc.com^
+||eohbjs.com^
 ||eouclub.com^
 ||eoyhkda.com^
 ||ep-manage.com^
 ||ep.emngrk.top/h53shw^
 ||ep.euignrg.top/?openExternalBrowser=1^
+||ephod.cc^
 ||epoch-d.com^
 ||epoch-exchange.com^
 ||epochcoindex.online^
@@ -5778,6 +5819,7 @@
 ||ethereum-operate.com^
 ||ethereum18miningarea.io^
 ||ethermine.vip^
+||ethersaver.com^
 ||ethflow.me^
 ||ethiax.gfrdx.com^
 ||ethminer-bch.com^
@@ -6046,6 +6088,7 @@
 ||fb.wldmall.vip^
 ||fbadsalliance.vip^
 ||fbbsdh.com^
+||fbcarca.okoob.com^
 ||fbookshopo.vip^
 ||fbpxckxb.top^
 ||fbsexcoin.com^
@@ -6109,6 +6152,7 @@
 ||fenglong909.xyz^
 ||fenglong919.xyz^
 ||fengyi505.xyz^
+||fengyuncapital.com^
 ||fenogm.com^
 ||fermolis.com^
 ||fesfunds.com^
@@ -6271,6 +6315,7 @@
 ||flowdot.top^
 ||flowextrade.com^
 ||flowinves.com^
+||flownexatw.com^
 ||flownova-tw.com^
 ||flownovatw.com^
 ||flownovbaa-tw.com^
@@ -6348,12 +6393,16 @@
 ||fotumi.tdcxy.com^
 ||fotune.metasafetwo.online^
 ||fotune.synergyten.online^
+||fowemeiadnnms.shop^
 ||foxbit-tw.com^
 ||fparagonmart-cart.store^
 ||fpavanteer.com^
 ||fpavanti.com^
 ||fpmarketsltd.cc^
+||fpspread.com^
+||fqfree.cc^
 ||fqmin.cc^
+||fqmin.top^
 ||fr12.top^
 ||france.goldnsales.com^
 ||france.metalmakt.com^
@@ -6701,6 +6750,7 @@
 ||gbebrokersasialtd.com^
 ||gbi.cc/GBI^
 ||gblspp.com^
+||gbotft.com^
 ||gbp.amcorx.com^
 ||gbp.annrc.com^
 ||gbp.autarci.com/^
@@ -6994,6 +7044,7 @@
 ||goldlue.sbs^
 ||goldlue.top^
 ||goldmansach.xyz^
+||goldmansachjp.sarl^
 ||goldmansachs1869.cn/index.html^
 ||goldmansachs1869.qasbcxc.com/index/login/login/token/159aa03a210eca69d649280d16d87a0b.html^
 ||goldmansachs1869.vip/^
@@ -7040,6 +7091,7 @@
 ||gorqenavil.com^
 ||gorwrich.finvizw.com^
 ||gosm.net^
+||gospeit.com^
 ||gostockeasy.com/zhaotong/AAaHw^
 ||gostockeasy.com/zhaotong/^
 ||gostockeasy.com/zhaotong/fDCJR/^
@@ -7107,9 +7159,11 @@
 ||gro11k.com^
 ||grocrypto.cc^
 ||grok-official.com^
+||growingline.it.com^
 ||growrich.finvizw.com^
 ||growrich.fnvezr.com^
 ||grtrade.pro^
+||grvfx.com^
 ||gs.16888gs.com^
 ||gs.app.bjhongpa.com/index/login/login/token/c91aca1aabafbda109a4c98c70d84fbc.html^
 ||gs.gs1869.com^
@@ -7122,6 +7176,7 @@
 ||gsbet.co^
 ||gsbet88.net^
 ||gsbet888.net^
+||gsbxhz.com^
 ||gscczh.com^
 ||gsctradingwarehousea.com^
 ||gsctradingwarehouseb.com^
@@ -7220,6 +7275,7 @@
 ||gxyfinclcs.com^
 ||gy.hdufejxe49.com^
 ||gy.qowub.cn^
+||gy.yyvss.com^
 ||gy001.cysj99.net/^
 ||gycn2019.com/mobile^
 ||gykg888.com/mobile^
@@ -7230,6 +7286,7 @@
 ||gzshhs.com/wap^
 ||gzshhs.com^
 ||gzxshg.top^
+||h.cwguhx.com^
 ||h.dh1dw.top^
 ||h.fijgz.top/h509^
 ||h.hfugp.tw/static/front/store^
@@ -7593,6 +7650,7 @@
 ||h5.xigishopping.com^
 ||h5.xinbiglobal.com^
 ||h5.xintinv.com^
+||h5.xt-xtw.com^
 ||h5.xtheta-eth.com^
 ||h5.xtheta-xau.com^
 ||h5.xtheta-xau.xyz^
@@ -7672,6 +7730,7 @@
 ||hb.gaogaoingb.cn^
 ||hb36588.net/^
 ||hbbsdup.extradtw.net/^
+||hbcapgo.tw^
 ||hbcapitals.tw^
 ||hbex8.vip^
 ||hbex88.vip^
@@ -7745,6 +7804,7 @@
 ||hfmq.club^
 ||hfsuni.icu^
 ||hfxetn.com^
+||hg.ghbdsds.top^
 ||hg.ghdbsbf.top^
 ||hg.ghsbsbbs.top^
 ||hg.jy1233.com^
@@ -7998,6 +8058,7 @@
 ||hsdddg.com^
 ||hsdfwish.com^
 ||hseglobal.xyz^
+||hsgcpro.cc^
 ||hsgcrossltws.com^
 ||hsht163.com^
 ||hsht355.com^
@@ -8261,6 +8322,7 @@
 ||iffepu.com^
 ||iffepw.com^
 ||iffepx.com^
+||ifiexacs.top^
 ||ifs.ifsmorgan.com/index/login/login.html^
 ||ifsc.gfmm.asia.center/#/^
 ||ifsc.gfmm.asia/^
@@ -8308,6 +8370,7 @@
 ||iju888.net/index.aspx^
 ||ikalaatrtys.com^
 ||ikengroup.com^
+||ikoboxtrading.bar^
 ||ikoboxtrading.club^
 ||ikoboxtrading.lat^
 ||ikoboxtrading.my^
@@ -8510,6 +8573,7 @@
 ||issn.preferred8.com/recordtransfer^
 ||issnferred8.com/^
 ||istargame.com.tw^
+||isxdeoix.com^
 ||it.danawa.it.com^
 ||it.euifco.com^
 ||it.fuieus.com^
@@ -8654,6 +8718,7 @@
 ||jkk779.com/^
 ||jl.yw79.bond^
 ||jmg-fin.com^
+||jmglobal-fin.com^
 ||jmskie.com^
 ||jmy.hyhtml5.com/#/start^
 ||jn1105336688.com^
@@ -8701,6 +8766,7 @@
 ||jpmchase.tw/download^
 ||jpmstockindex.com.tw^
 ||jpx-toshop.top^
+||jpxbhl.com^
 ||jpxgxk.com^
 ||jpxwwq.com^
 ||jqcapp.com^
@@ -8744,6 +8810,7 @@
 ||jubicoins.com^
 ||jubiuikk.com^
 ||juchao.live^
+||juchao.online^
 ||judson.mgraw-dest.com^
 ||jue.zdmya.com^
 ||jufh5w8v.8hmf5syqfbs.cc^
@@ -8885,6 +8952,7 @@
 ||kcoinuacrude.xyz^
 ||kcoinuacryptochart.xyz^
 ||kcoinuagold.xyz/app^
+||kcoinuarates.xyz/app^
 ||kcowebs.com^
 ||kd.bonwway.com/^
 ||kd.coas6.com/^
@@ -9007,6 +9075,7 @@
 ||kje.exfng.com/^
 ||kje.exfng.com^
 ||kjfjekjeqhw.com^
+||kjirs.com^
 ||kjod.mvslos.com^
 ||kjos.lonsll.com^
 ||kjs.kkjjaw.com^
@@ -9031,6 +9100,7 @@
 ||kn.kgtyhcbgxe48.cc^
 ||knhudye.com^
 ||knhuetud.com^
+||knhuydt.com^
 ||knmiouyf12.shop^
 ||knnexse.com^
 ||knonui.com^
@@ -9040,6 +9110,7 @@
 ||kntopyt.com^
 ||knuhdds.com^
 ||kohlscms.shop^
+||koinuc.com^
 ||konboos.com^
 ||kor.brnkton.store^
 ||koxcpcoin.com^
@@ -9066,6 +9137,7 @@
 ||kredoqwue.com^
 ||kredoviqw.com^
 ||kredovuhe.com^
+||kronex.site^
 ||krpbitc.com^
 ||krweb3.com^
 ||krystalat.com^
@@ -9127,6 +9199,7 @@
 ||kvehdafk.qian.drpj.tw/#/register/AEEuMMi1^
 ||kvexce.com^
 ||kvictor.bleava.com^
+||kvrcd.com^
 ||kw.ientunr.com^
 ||kwace.invescc.com/^
 ||kwace2.invesvo.com/^
@@ -9186,6 +9259,7 @@
 ||laredoute-trading.com^
 ||larkfundingghnct.com^
 ||lavishtradeo.com^
+||lavqoreni.com^
 ||lazada-cs1.store^
 ||lazada-ss1.website^
 ||lazada-ss1.xyz^
@@ -9485,6 +9559,7 @@
 ||lovebuystore.com^
 ||lovematevip.com^
 ||loveme6688.eu.cc^
+||loveme6699.eu.cc^
 ||loveofoneslife.com^
 ||lovesgoldtrade.com^
 ||loveshop.tw^
@@ -9626,6 +9701,7 @@
 ||m.99678.live^
 ||m.a758887.com^
 ||m.a853333.com^
+||m.a8883311.com^
 ||m.aabaxx.lat^
 ||m.ab188188.com^
 ||m.abaxx.work^
@@ -9665,6 +9741,7 @@
 ||m.aompj588.com^
 ||m.ap-ex.club/Home/invitation/0edq^
 ||m.ap/ex.club/Home/Login.htm^
+||m.applestoretw.com^
 ||m.at688.xyz^
 ||m.atfxvip.cc^
 ||m.atfxweb3.com^
@@ -9917,7 +9994,9 @@
 ||m.fxopentw.com^
 ||m.fxr-fin.com/index/login/login/token/5fe7^
 ||m.fxr-fin.com^
+||m.fxtus.com^
 ||m.gaitameonline.cn.com^
+||m.galaxuhdx.com^
 ||m.galaxusb.com^
 ||m.galaxusc.com^
 ||m.galaxusco.com^
@@ -10383,6 +10462,7 @@
 ||m.xpj16386.com^
 ||m.xpj3338.com^
 ||m.xpj3515.com^
+||m.xpj3555.cc^
 ||m.xpj36857.com^
 ||m.xpj6789.cc/^
 ||m.xpj80808.com/^
@@ -10426,6 +10506,7 @@
 ||m.yuwie.top/930kapp^
 ||m.zcugr.top/930kapp^
 ||m.zdex.store^
+||m.zelttop.com^
 ||m.zeocean-tw.com/^
 ||m.zfk6.top^
 ||m.zfk8.top^
@@ -10475,6 +10556,7 @@
 ||magnumtrading.co^
 ||mailaogu.com^
 ||main.gtcfxeo.com/wap^
+||main.gtcfxeo.com^
 ||main.gtcfxo.net^
 ||main.qcmtrading.net^
 ||main.tseanio.site^
@@ -10540,6 +10622,7 @@
 ||mallrecybling.uk^
 ||malltesco.com^
 ||malltikc.com^
+||malltikcg.top/www^
 ||malltikn.top^
 ||mambaequity.com^
 ||mambainvest.com^
@@ -10601,6 +10684,7 @@
 ||mart66.h1jtech.com/^
 ||martfamilydustry.com^
 ||martfamilyshop.com^
+||martfamilystry.com^
 ||martfamilyy.com^
 ||martfordeal.com^
 ||martyrouse.com^
@@ -10768,8 +10852,10 @@
 ||merchants.omgvip888.com^
 ||merchants.omgvip888.top^
 ||merchantside.shop^
+||merchantwap.chanbrothers-travel.com^
 ||mercycmosai.com^
 ||merilu-xemax.com^
+||merqonavil.com^
 ||merrillcrypto.net.tw^
 ||meser-dex.shop^
 ||meser-dex.today^
@@ -10781,6 +10867,7 @@
 ||meta.fcnwod.com^
 ||meta.fcnwodd.com^
 ||metab0ts.click^
+||metabasetrades.com^
 ||metabit.metbito.com^
 ||metabit30.mettbit.com^
 ||metabit52.metbito.com^
@@ -10815,6 +10902,7 @@
 ||mex80.8bitmex.com^
 ||mex99.6bitmex.com^
 ||mex99.bitmex7.com^
+||mexc.xgjssvip.top^
 ||mexcsie-ymg.top^
 ||mexcsis-eok.top^
 ||mexctiok.com^
@@ -10920,12 +11008,14 @@
 ||mitradeccc.com/#/lobby^
 ||mitradeccc.com/^
 ||mitradecf.com^
+||mitradento.com^
 ||mitradeop.com^
 ||mitradesweb.com^
 ||mitradeswebs.com^
 ||mitradetiw.com^
 ||mitradeword.com^
 ||mivaroexchangen.com^
+||mivelleshop-conservatory.shop^
 ||mivelleshop-magnolia.shop^
 ||mivelleshop-pergola.shop^
 ||mivelleshop-promenade.shop^
@@ -11013,6 +11103,8 @@
 ||mmbizurl.cn/s/oR9RxpXwC^
 ||mmbizurl.en/s.r9yGISW5y^
 ||mmeexxcoin.com^
+||mmfcma.com^
+||mmfqbp.com^
 ||mmftem.com^
 ||mmiscx.com^
 ||mmm.btcc.click^
@@ -11074,7 +11166,9 @@
 ||mobile.withline.store^
 ||moble.safeio.org^
 ||modelcoreaibug.com^
+||modelcoreaiburj.com^
 ||modelcoreaibuv.com^
+||modelcoreaibux.com^
 ||modelcoreaiconnect.com^
 ||modelcoreaidevlab.com^
 ||modelcoreaiservices.com^
@@ -11125,6 +11219,7 @@
 ||moonwelfi.com^
 ||morathenquilyon.com^
 ||more.excch.com/^
+||morganzor.com^
 ||morimotoo.com/^
 ||morningstarlink.com/#/login^
 ||morningstarlink.com/^
@@ -11216,6 +11311,7 @@
 ||much888.muhgtszacoin.com^
 ||mucp.net/^
 ||mue83x.com/jWhZe^
+||muhegroup.com^
 ||mujingyi.top^
 ||multi.funbods.com/^
 ||muousew.com^
@@ -11488,6 +11584,7 @@
 ||nextdoortw.com^
 ||nextstatix-3wsmcn55.manus.space^
 ||nexusqal.buzz^
+||nexusqal.casa^
 ||nexustejed.com^
 ||nexviafqt.com^
 ||nexviahubg.com^
@@ -11614,6 +11711,7 @@
 ||not.sihaipoe.com^
 ||nova.metaventures.online^
 ||novaeraai.optixaiplusinstitution.com^
+||novalithoria.com^
 ||novamdtwh.com^
 ||novamdtwk.com^
 ||novamdtwt.com^
@@ -11671,6 +11769,7 @@
 ||nutst.xyz/^
 ||nutst.xyz/site/login^
 ||nvevbg.top/Bph8EyoF.html^
+||nvquant.pro^
 ||nx666.cc^
 ||nxf.genesbo.com^
 ||nxhuanyi.com^
@@ -12200,6 +12299,7 @@
 ||pennsylvania905.gordonusd.com/^
 ||penny1011.aaawin88.com^
 ||pentw.cc^
+||pentw.top^
 ||pentwoo.cc^
 ||pereligiousnews.com^
 ||perstonee.com^
@@ -12290,6 +12390,7 @@
 ||pk.yaihapp.top^
 ||pkbonus.vip^
 ||pklydfty.love^
+||pklyly.diy^
 ||pl.goldenstore.vip^
 ||plant-worx.top^
 ||platofficial.kpcb88.com/^
@@ -12338,6 +12439,7 @@
 ||pncgrouppzb101.com^
 ||pneqf.sbs^
 ||pnkbvp.dp.api.qobt.cc/#/register/Am7uMMik^
+||pnvi-qnbr.info^
 ||pnxag.qfc1.top^
 ||podcastaw.com^
 ||podcastba.com^
@@ -12427,6 +12529,7 @@
 ||prienetraffix-central.shop^
 ||prienetraffix-galleria.shop^
 ||prienetrenz-bloom.shop^
+||prienetrenz-sapphire.shop^
 ||prientraffix-boutique.shop^
 ||prientraffix-dealer.shop^
 ||prientraffix-emporium.shop^
@@ -12465,6 +12568,7 @@
 ||pro.vattcxrract.shop^
 ||pro.wortad.com/^
 ||pro666.thaiprofits.net/^
+||proappdownload.com^
 ||probisgroup.com/cn/^
 ||procoin-tradingx.site^
 ||proexchangei.xyz^
@@ -12666,6 +12770,7 @@
 ||qq888.uvbassa.com^
 ||qqe.jgdsfzxer.cn^
 ||qsa.ghdws.com/KOnJr.html^
+||qsaved.com^
 ||qse.thvsvsh.cc^
 ||qt.bbdshhfsdf.cc^
 ||qt.bhdhsbfsf.cc^
@@ -12919,6 +13024,7 @@
 ||riveryc.com^
 ||rivolexa.vip^
 ||rj105.fexrj.com/^
+||rjbvdso.com^
 ||rjrfpm.com^
 ||rk.oepmgr.top/?openExternalBrowser=1^
 ||rk.oepmgr.top^
@@ -13117,6 +13223,7 @@
 ||sa.liixin.com/^
 ||sa.nbdhsd.cc^
 ||sa.tgsvvss.cc^
+||sa.tyusha.top^
 ||sa.uhgdsbd.top^
 ||sa.vbdsggdf.cc^
 ||sa.yhdhsbfs.top^
@@ -13325,6 +13432,7 @@
 ||secure.qcgexchange.com^
 ||secureclicksai.com^
 ||securities.aprmarkets.com/^
+||securitiesrqb.com^
 ||securiyyag82.com^
 ||securonexmarketsan.com^
 ||securonexmarketsen.com^
@@ -13374,6 +13482,7 @@
 ||ser.xitca.co^
 ||ser.xitca.site^
 ||ser.xitca.website^
+||seravolino.com^
 ||serc.serccapital.cc^
 ||sert.philochip.com^
 ||serve.airbnb-vip.vip^
@@ -13435,6 +13544,7 @@
 ||sgchi88.com/pc/index.html?superior=AG0000075059#/login^
 ||sgd588.xyz^
 ||sgelbeft.com^
+||sgelbmyh.com^
 ||sgelbtg.com^
 ||sgelbyv.com^
 ||sgelgat.com^
@@ -13459,6 +13569,7 @@
 ||sgx.exaschange.com^
 ||sgx7788.com^
 ||sgx88888.com^
+||sgxdoeu.cc^
 ||sgxstw.com/index/user/reglist.html^
 ||sgxstw.com^
 ||sgxtrader.cfd^
@@ -13532,6 +13643,7 @@
 ||shop1120.shop^
 ||shop1121.shop^
 ||shop1124.shop^
+||shop1212.shop^
 ||shop168.pro^
 ||shop168.xyz^
 ||shop2122.shop^
@@ -13579,6 +13691,7 @@
 ||shopify-commercialer.com^
 ||shopifybo.com^
 ||shopifycf.com^
+||shopifylw.com^
 ||shopifyzv.com^
 ||shopingcentral.shop^
 ||shopingcentrales.top^
@@ -13600,6 +13713,7 @@
 ||shopocadomall.com^
 ||shoponasia.com^
 ||shoporass.com^
+||shopp.s.gy^
 ||shopping-jf.com^
 ||shopping-ypd.com^
 ||shopping138.com^
@@ -13641,6 +13755,7 @@
 ||siemens-healthineercb.com^
 ||siemens-healthineerfg.com^
 ||siemens-healthineersa.com^
+||signaboutaiatw.com^
 ||signaboutaitw.com^
 ||signalfin.online/^
 ||signalfinancial.online/index/login/login.html?lang=zh-tw^
@@ -13667,6 +13782,7 @@
 ||simplefastoperation.com^
 ||simte.xyz^
 ||simubao.1234567.com.cn^
+||simxa.top^
 ||simxau.cc^
 ||sing9999.top^
 ||singapore2.shop^
@@ -13720,6 +13836,7 @@
 ||skywateronboardingb.com^
 ||sl.bejgnrk.top/h589023^
 ||sld.cafe^
+||sld.kids^
 ||sld.wang^
 ||slsauezyes.com^
 ||slss258.com^
@@ -13788,6 +13905,7 @@
 ||solveme.me^
 ||song5168.top1alliance.com/^
 ||song5168.viictec.com/^
+||sonhdfndsdgscb.dfughsndh.com^
 ||sonnet19.top^
 ||sonnet5.club^
 ||sonnet6.vip^
@@ -13805,7 +13923,9 @@
 ||sophisticatedcommerce-discount.shop^
 ||sophisticatedcommerce-emporium.shop^
 ||sophisticatedcommerce-gallery.shop^
+||sophisticatedcommerce-mercato.shop^
 ||sophisticatedcommerce-outlet.shop^
+||sophisticatedcommerce-radiant.shop^
 ||sophisticatedcommerce-treasure.shop^
 ||sorqelavin.com^
 ||sotnssssvvvvvip.store^
@@ -13979,6 +14099,7 @@
 ||stellarx-xa.com^
 ||stellarx-xb.com^
 ||stellarx-xc.com^
+||stellarxglobal.com^
 ||stelyratradehub.com^
 ||stelyratradehubloen.com^
 ||stenbittrc.top^
@@ -13998,6 +14119,7 @@
 ||stocks.dfiniw-pro.com^
 ||stocks.eflsdj.com^
 ||stocks.finipro-vip.com^
+||stocks.fintws-pro.com^
 ||stocks.fitwiop-vip.com^
 ||stocks.goayhc.com^
 ||stocks.hoiasf.com^
@@ -14066,6 +14188,7 @@
 ||sunerca.com^
 ||sunercs.com^
 ||suninginvite.com^
+||suningshoptw.com^
 ||sunrayforex.com/^
 ||sunyaodong.top/konjr.html^
 ||suo.im/5umBXy^
@@ -14170,6 +14293,7 @@
 ||sym.msctwn.com^
 ||synapselattice-tw.com^
 ||synapselatticea.com^
+||synapsetwlattice.com^
 ||synesen.com^
 ||synetear.com^
 ||synetemr.com^
@@ -14259,7 +14383,9 @@
 ||t.obitomp.com^
 ||t.obitpwz.com^
 ||t.obitqln.com^
+||t.obitqst.com^
 ||t.obitrzx.com^
+||t.obituwp.com^
 ||t.obitvpd.com^
 ||t.prouqt.com^
 ||t.scone9988.top/^
@@ -14337,6 +14463,7 @@
 ||tastyizs.com^
 ||tastymxp.com^
 ||tastyqti.com^
+||tastyrgx.com^
 ||tastyuti.com^
 ||tastywjd.com^
 ||tastywjv.com^
@@ -14380,7 +14507,9 @@
 ||tch.nze6988.top^
 ||tch68.net/^
 ||tch68.net^
+||tchh.space^
 ||tcmj88.cc^
+||tcoupangcorpp.com^
 ||tcsomen.aclarin.com^
 ||tcsomen.tdcxyers.com^
 ||td.bitcoinacme.com/h5^
@@ -14486,7 +14615,9 @@
 ||tft.juhengtw.com/^
 ||tft.sddpincer.com/^
 ||tft.sdpinter.com/^
+||tfxaaa.com^
 ||tfxjp.org^
+||tfxjpc.com^
 ||tg.cmeusa.pw/^
 ||tg.cmeusa.pw^
 ||tg.hgyhcxgas40.cc^
@@ -14566,6 +14697,7 @@
 ||ti.ttxnxjn.qpon^
 ||tianli808.com^
 ||tianmao888.cc^
+||tianmurc.com^
 ||tianw1688.com^
 ||tianxinjade333.com^
 ||tianxinjade777.com^
@@ -14840,6 +14972,7 @@
 ||toroforextw.com^
 ||tosatwrlp.pro^
 ||tosumall.com^
+||tothemoons.cyou^
 ||touching.love^
 ||touhes.com^
 ||touhui.net^
@@ -14847,6 +14980,7 @@
 ||tovipspc24.com/jm3ajlp^
 ||tp1.ainetwk.com^
 ||tpe.dtrich88.com/^
+||tpkshoplaitko.cc^
 ||tpoxvip.cc^
 ||tpsat.lanjaan.com^
 ||tq5grx4du.rkgpnbz6c.com^
@@ -15273,6 +15407,7 @@
 ||tw.liangyua.com^
 ||tw.maidaivm.com^
 ||tw.merrilllynch.top^
+||tw.mev-n.com^
 ||tw.mginvestmentstw.net/^
 ||tw.mgkm.top^
 ||tw.mogucy.com^
@@ -15457,6 +15592,7 @@
 ||twatfx.vip^
 ||twb.ibm999.net/^
 ||twb.ibm999.net^
+||twb1688.krakeline.com^
 ||twbellemaison.app^
 ||twbellemaison.shop^
 ||twbellemaisonshop.app^
@@ -15492,6 +15628,7 @@
 ||twinternationgold.com^
 ||twiu.twtsh.top/h5^
 ||twkuantokusta.com^
+||twkuantokustastore.com^
 ||twld.cc^
 ||twld.top^
 ||twldhot.cc^
@@ -15504,6 +15641,7 @@
 ||twn.bitvovo.asia^
 ||twnamshi.com^
 ||twnamshimarket.com^
+||twnamshitrade.com^
 ||twni.twunt.cyou/h5^
 ||twonly.akoues.com^
 ||twp2.lead66.com^
@@ -15661,7 +15799,9 @@
 ||ulza.metalustit.com^
 ||umamieth.com^
 ||umamikv.com^
+||umamile.com^
 ||umamiyn.com^
+||umkaonlinetw.com^
 ||umkatwmall.com^
 ||umkatwshop.com^
 ||umlbvbhw.cn^
@@ -15744,6 +15884,7 @@
 ||usa.tfree-save-time.com^
 ||usa.wingfr.com/^
 ||usa11.keenly-signaltrack.com^
+||usaa.safes-dataguard.com^
 ||usabanks.net^
 ||usbank.vip/^
 ||usbank.vip/index^
@@ -15895,6 +16036,7 @@
 ||uutu.twtiin.cyou/h5^
 ||uuu002.gaanvc.com/^
 ||uuxgg.com^
+||uvowsx.vip^
 ||uvvtvideo.com^
 ||uwjhqidv.gensparkspace.com^
 ||uwt11ldf6cy6.com^
@@ -15959,6 +16101,7 @@
 ||vaynixapp.com^
 ||vbhdbah1mansdba.com^
 ||vbhk.bcxsg.social^
+||vbues.com^
 ||vclbpfd.com^
 ||vcs168.superstarworker.com^
 ||vdir.uejfos.com/WVC4.app^
@@ -16034,6 +16177,7 @@
 ||view.finntwovip-pro.top^
 ||view.gudone-mgr.top^
 ||view.treskc-evg.top^
+||view.zzsdc-wua.top^
 ||vinmarty-tw.com^
 ||vinowan.com^
 ||viodaatomicswap.com^
@@ -16097,11 +16241,13 @@
 ||vipjmtclls.com^
 ||viplswjs88.com/^
 ||vipmalldownload.com^
+||vipmotesc.com^
 ||vipmounls.com^
 ||vipnlooee.com^
 ||vipokb.top^
 ||vippeloeks.com^
 ||vippiotesk.com^
+||vipquilvx.com^
 ||viprakutenmp.com^
 ||vipreate.com^
 ||viprsdcos.com^
@@ -16140,6 +16286,7 @@
 ||vjasdc.cfd^
 ||vjfsg.shop^
 ||vkfikheuw.com^
+||vkrgd.com^
 ||vlctdfex.com^
 ||vlctdforex.com^
 ||vlctdfx.com^
@@ -16510,6 +16657,7 @@
 ||wealthchange.lxsjai.com/wap^
 ||wealthchange.zwuoc.com/wap^
 ||wealthfree1688.xyz/s/GJNE^
+||wealthfront-test.fanghe.it.com^
 ||wealthy.aeolontw.com^
 ||wealthy.nepktunexchanger.com^
 ||wealthy.neptunexchangkz.com^
@@ -16688,6 +16836,7 @@
 ||web3trode.qpon^
 ||web3vaultx.qpon^
 ||web4.vip^
+||webamprofittw.com^
 ||webamprofittw.vip^
 ||webdft.com^
 ||webh5.webaceo.com^
@@ -16739,6 +16888,7 @@
 ||weshinestock.com^
 ||weshinestocks.com^
 ||weshinetw.com^
+||wetoall.com^
 ||wf.epmgirc.top/h53shw^
 ||wff.dwshuoc.com^
 ||wff.envrch.com^
@@ -16768,6 +16918,7 @@
 ||whikyshop.com^
 ||whikystorage.top^
 ||whisketlallsklpby.top^
+||whisketlallskol.top^
 ||whiskeyall.top^
 ||whiskeyallx.top^
 ||whiskeyyallskolklinan.top^
@@ -16923,6 +17074,8 @@
 ||wooahzc.com^
 ||wooaqfn.com^
 ||wooavjk.com^
+||wooazfp.com^
+||wookqvz.com^
 ||work4bit.top^
 ||workcplacsl.com^
 ||workplaveru.com^
@@ -16994,6 +17147,7 @@
 ||wt.bepumarkets.com^
 ||wt.cnanputfvbq.com^
 ||wt.gopugroup.com^
+||wt.iticapitalltd.com^
 ||wtcetn.com/^
 ||wtipcaroer.com^
 ||wtsno3q1.ai-sctt.com^
@@ -29490,6 +29644,7 @@
 ||xellencex-finanace.com^
 ||xellencexfinanace.com^
 ||xeltravoclub.com^
+||xeltravocrypo.com^
 ||xenocryptexchange.com^
 ||xenqoravithyl.com^
 ||xerpirea.com^
@@ -29549,6 +29704,7 @@
 ||xlbitbankk.oo25.icu.cdn.cloudflare.net^
 ||xlogb.com^
 ||xm.xqyxkb.com/msMteP^
+||xmaxcrypto.com^
 ||xmbrokerfxfx.com^
 ||xmexchang.com^
 ||xmglobalvip.com^
@@ -29945,6 +30101,7 @@
 ||yungu.io/#/home^
 ||yunnanytianyun.com/^
 ||yunshengfx.com^
+||yunshenginvestment.com^
 ||yuruyijade.com^
 ||yusiaasi.cc^
 ||yutdprocrm.com^
@@ -29974,6 +30131,7 @@
 ||yzejn.xyz^
 ||yzhtny.com/^
 ||yzshulaibao.com/app^
+||yztquant.net^
 ||z-tw-scanteak.com^
 ||z.com.trade/login^
 ||z.com^
@@ -29991,10 +30149,12 @@
 ||z880.8legend.vip^
 ||z8eap.com^
 ||z93563.xyz^
+||za.vbcbsf.top^
 ||za.zxsdf.top^
 ||za1or-fever.store^
 ||za1or-fore.online^
 ||za1or-gofo.online^
+||za1or-plus.store^
 ||za1ora-so.online^
 ||za1ora-tw.online^
 ||za1orfun.online^
@@ -30004,6 +30164,7 @@
 ||zaifjbu.com^
 ||zaifrhe.com^
 ||zaifube.com^
+||zaifyhj.com^
 ||zal0r-fore.online^
 ||zalora-good.shop^
 ||zalora-good1.com^
@@ -30060,6 +30221,7 @@
 ||zentoivl.com^
 ||zentorhi.com^
 ||zentoshj.com^
+||zentotrf.com^
 ||zentraxbe.com^
 ||zentx-prs.com^
 ||zeoceantw.com/^
@@ -30230,6 +30392,7 @@
 ||zlwqbg.com/m^
 ||zlxzhsotw.pro^
 ||zn9.sales0-mall.com^
+||znxbvm.com^
 ||zodiacmine.org^
 ||zolo.tw^
 ||zolquarenthima.com^
